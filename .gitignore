@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+
+# Output
+output/*.dot
+output/*.png
+output/*.json
+
+# ML artifacts
+ml/data/
+ml/model/*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
